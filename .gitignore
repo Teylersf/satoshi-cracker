@@ -1,0 +1,20 @@
+node_modules
+.next
+out
+build
+.env*
+*.log
+.DS_Store
+.vercel
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Operator-private: never commit recovered keys
+found_keys.txt
+
+# GPU side-channel — addresses are derivable but the build/output is local
+gpu/addresses.txt
+gpu/gpu_found.txt
+gpu/temp-guard.log
+gpu/BitCrack/
+gpu/cuBitCrack.exe
