@@ -48,13 +48,13 @@
     "gpu:watch": "node scripts/gpu-watcher.mjs"
   },
   "dependencies": {
-    "next": "^15.0.3",
+    "next": "^16.2.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.9.0",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.2.15",
     "@types/react-dom": "^19.0.0",
     "typescript": "^5.6.3"
   },
